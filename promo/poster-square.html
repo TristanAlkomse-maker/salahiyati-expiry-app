@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>صلاحيتي - منشور مربع</title>
+<link rel="stylesheet" href="app/fonts.css">
+<style>
+/* Square post: headline on top, phone on the right with the three steps beside it, contact bar at the bottom */
+:root {
+  --moss: #576238; --mustard: #FFD95D; --bg: #E7E0CC; --fg: #2A3119; --muted: #667050; --on-hi: #3A4120; --eggshell: #F0EADC; --surface: #FBF8F0; --line: #D9D1BA;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 1080px; height: 1080px; }
+body { background: var(--bg); color: var(--fg); font-family: "Tajawal", system-ui, sans-serif; overflow: hidden; }
+.post { width: 1080px; height: 1080px; padding: 44px 52px; display: flex; flex-direction: column; gap: 22px; }
+.head { display: flex; flex-direction: column; gap: 14px; }
+.tag { align-self: flex-start; background: var(--mustard); color: var(--on-hi); font-weight: 700; font-size: 20px; padding: 3px 18px; border-radius: 99px; }
+h1 { margin: 0; font-size: 52px; line-height: 1.2; font-weight: 800; color: var(--moss); text-wrap: balance; }
+p.lead { margin: 0; font-size: 23px; line-height: 1.7; font-weight: 500; }
+.mid { flex: 1; min-height: 0; display: flex; align-items: center; gap: 46px; }
+.phone { flex: none; height: 560px; width: auto; filter: drop-shadow(0 22px 28px rgba(30, 36, 16, .38)); }
+ol { flex: 1; min-width: 0; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 16px; }
+li { display: grid; grid-template-columns: 46px minmax(0, 1fr); gap: 16px; align-items: center; background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 18px 20px; }
+li .n { width: 46px; height: 46px; border-radius: 50%; background: var(--moss); color: var(--eggshell); font-weight: 800; font-size: 23px; display: grid; place-items: center; }
+li b { display: block; font-size: 25px; font-weight: 800; line-height: 1.35; }
+li span.s { display: block; font-size: 20px; color: var(--muted); font-weight: 500; line-height: 1.5; margin-top: 2px; }
+.cta { background: var(--moss); color: var(--eggshell); border-radius: 22px; padding: 18px 28px; display: grid; gap: 6px; }
+.cta b { font-size: 29px; font-weight: 800; }
+.cta p { margin: 0; font-size: 22px; line-height: 1.7; }
+.cta .page { background: var(--mustard); color: var(--on-hi); font-weight: 800; padding: 1px 12px; border-radius: 8px; display: inline-block; }
+</style>
+</head>
+<body>
+<div class="post">
+  <header class="head">
+    <span class="tag">نسخة تجريبية للمعاينة</span>
+    <h1>صلاحيتي: تطبيق أندرويد لمتابعة تواريخ الصلاحية</h1>
+    <p class="lead">وجّه الكاميرا نحو العبوة، فيقرأ التطبيق تاريخ الانتهاء ويحسب الأيام المتبقية ويحفظ المنتج في مخزونك وينبّهك قبل أن يفسد.</p>
+  </header>
+  <div class="mid">
+    <img class="phone" src="phone.png" alt="">
+    <ol>
+      <li><span class="n">1</span><div><b>امسح الباركود أو واجهة العبوة</b><span class="s">بكاميرا الهاتف لمعرفة الاسم</span></div></li>
+      <li><span class="n">2</span><div><b>امسح التاريخ</b><span class="s">المطبوع أسفل العبوة أو أعلاها</span></div></li>
+      <li><span class="n">3</span><div><b>راجع البيانات واحفظ</b><span class="s">يُحفظ المنتج مباشرة في قسم المخزون</span></div></li>
+    </ol>
+  </div>
+  <div class="cta">
+    <b>تريد تطبيقًا أو موقعًا بهذا الشكل؟</b>
+    <p>للتواصل والطلب راسل صفحتي على فيسبوك: <span class="page">المبرمج | تصميم مواقع وتطبيقات</span></p>
+  </div>
+</div>
+</body>
+</html>
